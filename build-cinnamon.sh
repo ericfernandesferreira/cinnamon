@@ -68,7 +68,6 @@ for dir in \
   cinnamon-menus \
   cinnamon-control-center \
   libstemmer \
-  libadwaita \
   zenity \
   cogl \
   clutter \
