@@ -7,7 +7,7 @@
 # Modified again by Eric Fernandes Ferreira <candelabrus@gmail.com> for my personal Cinnamon Project
 
 PRGNAM=gthumb
-VERSION=${VERSION:-3.12.10}
+VERSION=${VERSION:-4.0.3}
 BUILD=${BUILD:-1}
 TAG=${TAG:-_SBo}
 
@@ -19,7 +19,7 @@ if [ -z "$ARCH" ]; then
   esac
 fi
 
-wget -c https://download.gnome.org/sources/gthumb/3.12/$PRGNAM-$VERSION.tar.xz
+wget -c https://download.gnome.org/sources/gthumb/4.0/$PRGNAM-$VERSION.tar.xz
 
 CWD=$(pwd)
 TMP=${TMP:-/tmp/csb}
@@ -66,9 +66,6 @@ cd build
     --localstatedir=/var \
     --mandir=/usr/man \
     --buildtype=release \
-    -Dgstreamer=true \
-    -Dlibbrasero=false \
-    -Dwarn-deprecated=false \
     ..
 
   meson configure
@@ -83,7 +80,7 @@ find $PKG/usr/man -type f -exec gzip -9 {} \;
 for i in $( find $PKG/usr/man -type l ) ; do ln -s $( readlink $i ).gz $i.gz ; rm $i ; done
 
 mkdir -p $PKG/usr/doc/$PRGNAM-$VERSION
-cp -a AUTHORS COPYING ChangeLog* MAINTAINERS NEWS PERFORMANCE README* \
+cp -a COPYING ChangeLog* MAINTAINERS NEWS README* \
   $PKG/usr/doc/$PRGNAM-$VERSION
 cat $CWD/$PRGNAM.SlackBuild > $PKG/usr/doc/$PRGNAM-$VERSION/$PRGNAM.SlackBuild
 

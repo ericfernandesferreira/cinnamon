@@ -46,6 +46,7 @@ for dir in \
   libtimezonemap \
   python3-pyinotify \
   python3-libsass \
+  python3-webencodings \
   tinycss2 \
   setproctitle \
   ptyprocess \
@@ -54,6 +55,7 @@ for dir in \
   gtksourceview5 \
   exempi \
   dmz-cursor-theme \
+  gtk4-layer-shell \
   cjs \
   python-pam \
   cinnamon-desktop \
@@ -68,7 +70,6 @@ for dir in \
   cinnamon-menus \
   cinnamon-control-center \
   libstemmer \
-  zenity \
   cogl \
   clutter \
   clutter-gtk \
